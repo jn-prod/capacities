@@ -1,0 +1,30 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.secret
+*.key
+secrets/
+credentials/
+
+# Local artifacts and dependencies
+node_modules/
+dist/
+.artifacts/
+skills/*/.artifacts/
+*.log
+*.backup
+*.dump
+backups/
+
+# OS and editors
+.DS_Store
+.vscode/
+.idea/
+
+# Local agent configuration and runtime
+.claude/
+.codex/
+.gemini/
+.agents/
+.privacy-denylist

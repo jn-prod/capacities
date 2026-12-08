@@ -1,0 +1,50 @@
+<section class="ds-specimen">
+  <h2 class="ds-specimen__title">Buttons — <code>.c-button</code></h2>
+  <div class="c-button-stack">
+    <a class="c-button c-button--brand" href="#">Primary action</a>
+    <a class="c-button c-button--dark" href="#">Secondary action</a>
+    <a class="c-button c-button--dark-outline" href="#">Outlined action</a>
+    <button class="c-button c-button--brand" type="button" disabled>Disabled</button>
+  </div>
+  <div class="c-card c-card--brand c-card--medium"><div class="c-button-stack"><a class="c-button c-button--light" href="#">Light action</a><a class="c-button c-button--light-outline" href="#">Light outline</a></div></div>
+</section>
+<section class="ds-specimen">
+  <h2 class="ds-specimen__title">Controls — <code>.c-control</code> and <code>.c-field</code></h2>
+  <div class="c-field"><label for="example-email">Email address</label><input class="c-control" id="example-email" type="email" value="hello@example.test" /></div>
+  <select class="c-control" aria-label="Example selection"><option>First option</option></select>
+  <input class="c-control" type="text" value="Disabled control" aria-label="Disabled control" disabled />
+</section>
+<section class="ds-specimen">
+  <h2 class="ds-specimen__title">Cards — <code>.c-card</code></h2>
+  <div class="c-card c-card--neutral c-card--small"><strong>Small</strong> · compact surface</div>
+  <div class="c-card c-card--flat c-card--medium"><strong>Medium</strong> · standard surface</div>
+  <div class="c-card c-card--brand c-card--large"><strong>Large</strong> · prominent surface</div>
+  <div class="c-card c-card--info c-card--small"><strong>Information.</strong> Semantic information aliases.</div>
+  <div class="c-card c-card--alert c-card--small"><strong>Alert.</strong> Semantic alert aliases.</div>
+  <div class="c-card c-card--flat c-card--outline c-card--medium"><strong>Outline</strong> · bordered surface</div>
+  <aside class="c-card c-card--neutral c-card--medium c-callout"><h3 class="c-callout__title">Callout</h3><p class="c-callout__text">A content layer composed on top of a card.</p></aside>
+</section>
+<section class="ds-specimen">
+  <h2 class="ds-specimen__title">Tabs — <code>.c-tabs</code></h2>
+  <nav class="c-tabs" aria-label="Example tabs"><ul class="c-tabs__nav"><li><a class="c-tabs__tab" href="#" aria-current="page">Overview</a></li><li><a class="c-tabs__tab" href="#">Details</a></li><li><a class="c-tabs__tab" href="#">Resources</a></li></ul></nav>
+</section>
+<section class="ds-specimen">
+  <h2 class="ds-specimen__title">Progress and statistics — <code>.c-progress</code>, <code>.c-stat</code></h2>
+  <div class="c-stat c-stat--bar c-card c-card--flat c-card--medium"><div class="c-stat__item"><span class="c-stat__label">Completed</span><span class="c-stat__value">8/10</span></div><div class="c-stat__item"><span class="c-stat__label">Score</span><span class="c-stat__value">80%</span></div><div class="c-stat__item"><span class="c-stat__label">Status</span><span class="c-stat__value">Ready</span></div></div>
+  <dl class="c-stat c-stat--list c-card c-card--neutral c-card--medium"><div class="c-stat__item"><dt class="c-stat__label">Checks passed</dt><dd class="c-stat__value">16/20</dd></div><div class="c-stat__item"><dt class="c-stat__label">Coverage</dt><dd class="c-stat__value">80%</dd></div></dl>
+  <progress class="c-progress" max="10" value="8">8 of 10</progress>
+</section>
+<section class="ds-specimen">
+  <h2 class="ds-specimen__title">Identity and metadata — <code>.c-avatar</code>, <code>.c-icon</code>, <code>.c-meta</code>, <code>.c-tag</code></h2>
+  <div class="c-button-stack"><img class="c-avatar c-avatar--small" src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 96 96%27%3E%3Crect width=%2796%27 height=%2796%27 fill=%27%23dee2e6%27/%3E%3Ccircle cx=%2748%27 cy=%2736%27 r=%2718%27 fill=%27%23676b70%27/%3E%3Cpath d=%27M12 96c4-26 20-38 36-38s32 12 36 38%27 fill=%27%23676b70%27/%3E%3C/svg%3E" alt="Example profile avatar" /><img class="c-avatar c-avatar--medium" src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 96 96%27%3E%3Crect width=%2796%27 height=%2796%27 fill=%27%23dee2e6%27/%3E%3Ccircle cx=%2748%27 cy=%2736%27 r=%2718%27 fill=%27%23676b70%27/%3E%3Cpath d=%27M12 96c4-26 20-38 36-38s32 12 36 38%27 fill=%27%23676b70%27/%3E%3C/svg%3E" alt="Example profile avatar" /></div>
+  <p class="c-meta"><span class="c-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /></svg></span> Icon at 1em · Example metadata</p>
+  <p><a class="c-tag" href="#">#design</a> <a class="c-tag" href="#">#frontend</a></p>
+</section>
+<section class="ds-specimen">
+  <h2 class="ds-specimen__title">Editorial card — <code>.c-publication-card</code></h2>
+  <article class="c-publication-card c-card c-card--flat c-card--medium">
+    <header class="c-publication-card__header"><p><a class="c-tag" href="#">#engineering</a></p><h3 class="c-publication-card__title"><a class="u-link--dark" href="#">Building interfaces with a clear contract</a></h3><time class="c-meta" datetime="2026-01-15">15/01/2026</time></header>
+    <p class="c-publication-card__summary">A concise example of an editorial summary using the shared card anatomy.</p>
+  </article>
+  <figure class="c-card c-card--flat c-card--medium c-quote"><blockquote class="c-quote__text"><p>Clarity is a feature of the interface.</p></blockquote><figcaption class="c-quote__author">Example author</figcaption></figure>
+</section>
