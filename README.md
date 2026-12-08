@@ -37,6 +37,10 @@ docs/                   # Architecture, authoring and quality guidance
 
 The design skill includes its reference Sass system, contract, specimen and gallery tooling. The reference theme demonstrates one coherent implementation; consumers should adapt theme-level values to their product rather than treating example branding or typography as universal defaults.
 
+## Work tracking
+
+Use this repository's GitHub Issues for all persistent work tracking. Do not add TODO, PLAN or backlog files. Keep execution plans ephemeral and follow the repository's existing labels and guidance when creating issues.
+
 ## Commands
 
 ```sh

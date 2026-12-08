@@ -75,6 +75,10 @@ Design contract + canonical Sass + HTML specimen
                   visual review
 ```
 
+## Work tracking
+
+GitHub Issues is the only persistent tracker for repository work. Do not keep TODO lists, implementation plans, task queues or backlogs in files, skills or generated artifacts. Execution plans are transient runtime data and must not be persisted. Before creating an issue, inspect this repository's labels and guidance and search for duplicates. Do not mirror another repository's backlog.
+
 ## Boundaries
 
 - Do not add shared runtime directories pre-emptively.
