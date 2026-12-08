@@ -17,6 +17,15 @@ It is not a consumer project. Do not introduce application-specific business log
 - Distinguish instructions, references, scripts, assets and factory tooling.
 - Do not claim a check succeeded unless it was executed.
 
+## Work tracking
+
+- GitHub Issues is the only persistent tracker for work owned by this repository.
+- Do not add TODO, PLAN, task-list, sprint-plan or backlog files.
+- Keep execution plans transient; never persist them in repository files, skill resources, generated artifacts or durable memory.
+- Before creating an issue, inspect the repository's existing labels and issue templates, read relevant repository guidance, and search for duplicates.
+- Reuse existing labels and conventions. This repository currently has no dedicated issue forms; use a concise issue body and existing labels rather than importing another repository's templates.
+- Do not mirror work owned by another repository here. Create or update the issue in the repository that owns the work.
+
 ## Architecture
 
 - `skills/<name>/SKILL.md`: source of a skill.
