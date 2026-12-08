@@ -1,0 +1,21 @@
+{
+  "name": "ai-factory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frontend engineering harness and skills for AI agents",
+  "packageManager": "pnpm@12.25.1",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "lint": "node scripts/lint.mjs",
+    "test": "node --test",
+    "package": "node scripts/package.mjs",
+    "design:build": "node skills/design/scripts/build.mjs",
+    "design:check": "node skills/design/scripts/build.mjs --check",
+    "design:capture": "pnpm design:build && node skills/design/scripts/capture.mjs",
+    "video:sheet": "node skills/video-research/scripts/video-sheet.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2",
+    "sass": "^1.106.1"
+  }
+}
