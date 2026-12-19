@@ -16,6 +16,6 @@
   },
   "devDependencies": {
     "playwright": "1.66.1",
-    "sass": "^1.106.1"
+    "sass": "^2.0.0"
   }
 }
